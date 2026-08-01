@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do Life Dashboard</title>
+ 
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+ 
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+ 
+  <!-- Tombol ganti tema Light/Dark -->
+  <button id="themeToggle" class="theme-toggle" aria-label="Ganti tema Light/Dark" title="Ganti tema">
+    <span id="themeIcon">🌙</span>
+  </button>
+ 
+  <main class="dashboard">
+ 
+    <!-- ================= HEADER ================= -->
+    <section class="card header-card">
+      <div class="clock" id="clock">00:00:00</div>
+      <div class="date" id="date">Hari, Tanggal Bulan Tahun</div>
+      <div class="greeting-row">
+        <h1 class="greeting" id="greeting">Good Morning</h1>
+      </div>
+      <div class="name-input-wrapper">
+        <input type="text" id="userName" class="name-input" placeholder="Masukkan nama Anda...">
+      </div>
+    </section>
+ 
+    <!-- ================= ROW 2: TIMER + TASKS ================= -->
+    <div class="row-two">
+ 
+      <!-- ========== FOCUS TIMER ========== -->
+      <section class="card timer-card">
+        <h2 class="card-title">Focus Timer</h2>
+ 
+        <div class="timer-display" id="timerDisplay">25:00</div>
+ 
+        <div class="timer-controls">
+          <button id="startBtn" class="btn btn-primary">Start</button>
+          <button id="stopBtn" class="btn btn-secondary">Stop</button>
+          <button id="resetBtn" class="btn btn-secondary">Reset</button>
+        </div>
+ 
+        <div class="timer-duration">
+          <label for="durationSelect">Durasi:</label>
+          <select id="durationSelect" class="duration-select">
+            <option value="15">15 menit</option>
+            <option value="20">20 menit</option>
+            <option value="25" selected>25 menit</option>
+            <option value="30">30 menit</option>
+            <option value="45">45 menit</option>
+            <option value="60">60 menit</option>
+          </select>
+        </div>
+      </section>
+ 
+      <!-- ========== TO-DO LIST ========== -->
+      <section class="card tasks-card">
+        <h2 class="card-title">Tasks</h2>
+ 
+        <div class="task-input-row">
+          <input type="text" id="taskInput" class="task-input" placeholder="Tambah tugas baru...">
+          <button id="addTaskBtn" class="btn btn-primary">Add</button>
+        </div>
+ 
+        <ul class="task-list" id="taskList">
+          <!-- Task items akan dirender oleh JavaScript -->
+        </ul>
+      </section>
+ 
+    </div>
+ 
+    <!-- ================= ROW 3: QUICK LINKS ================= -->
+    <section class="card links-card">
+      <h2 class="card-title">Quick Links</h2>
+ 
+      <div class="link-input-row">
+        <input type="text" id="linkName" class="link-input" placeholder="Nama Link">
+        <input type="text" id="linkUrl" class="link-input" placeholder="URL">
+        <button id="addLinkBtn" class="btn btn-primary">Add Link</button>
+      </div>
+ 
+      <div class="links-container" id="linksContainer">
+        <!-- Quick link items akan dirender oleh JavaScript -->
+      </div>
+    </section>
+ 
+  </main>
+ 
+  <script src="js/script.js"></script>
+</body>
+</html>
+ 
